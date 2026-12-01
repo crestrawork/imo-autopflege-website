@@ -3,10 +3,10 @@
   font-weight:300 800;font-style:normal;font-display:swap;
 }
 :root{
-  --bg:#0e0e0f; --bg2:#151516; --karte:#1b1b1d; --linie:#2a2a2d;
-  --txt:#eef2f6; --mut:#a3a3a8; --akz:#ffd23f; --akz2:#ffb800; --gelb:#ffd23f; --blau:#4d94ff; --wa:#25d366; --warn:#ff6b6b;
-  --linie-ui:#66666b;   /* Rahmen für Bedienelemente, WCAG-konform */
-  --rad:16px; --schatten:0 18px 50px rgba(0,0,0,.45);
+  --bg:#ffffff; --bg2:#eef4ff; --karte:#ffffff; --linie:#dbe4f3;
+  --txt:#0f1b33; --mut:#53607a; --akz:#1b5fd9; --akz2:#3f86ff; --gelb:#ffd23f; --blau:#1b5fd9; --wa:#25d366; --warn:#e5484d;
+  --linie-ui:#8a97b0;   /* Rahmen für Bedienelemente, WCAG-konform */
+  --rad:16px; --schatten:0 18px 50px rgba(15,27,51,.14);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -357,3 +357,58 @@ footer p{margin:12px 0 0}
 .liste span:before,.vorteile li:before{color:var(--blau)}
 .liste .plus:before{color:var(--mut)}
 .schild{color:#111}
+
+/* ===== Helles, lebendiges Farbschema (IMO-Blau + Gelb) ===== */
+.btn{background:linear-gradient(135deg,#ffd23f,#ffbf1a);color:#111}
+.btn:hover{box-shadow:0 12px 30px rgba(255,191,26,.4)}
+.btn-ghost{background:transparent;color:var(--txt);border:1px solid var(--linie-ui)}
+.btn-ghost:hover{background:rgba(27,95,217,.06);border-color:var(--akz)}
+.links a.btn{color:#111}
+.fortschritt{background:linear-gradient(90deg,#ffd23f,#ffbf1a)}
+
+#nav.fest{background:rgba(255,255,255,.94);box-shadow:0 4px 20px rgba(15,27,51,.06)}
+#nav:not(.fest) .logo{color:#fff}
+#nav:not(.fest) .burger span{background:#fff}
+@media(min-width:761px){
+  #nav:not(.fest) .links a:not(.btn){color:rgba(255,255,255,.88)}
+  #nav:not(.fest) .links a:not(.btn):hover{color:#fff}
+}
+
+.hero{color:#fff;background:
+  radial-gradient(60% 70% at 85% 15%,rgba(255,210,63,.35),transparent 60%),
+  radial-gradient(50% 60% at 0% 100%,rgba(34,176,255,.45),transparent 65%),
+  linear-gradient(135deg,#1450c4,#1b5fd9 45%,#2f8bff)}
+.hero .raster{--linie:rgba(255,255,255,.12)}
+.hero h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ffd23f}
+.hero .lead{color:rgba(255,255,255,.88)}
+.hero .badge{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff}
+.hero .fakten{border-top-color:rgba(255,255,255,.28)}
+.hero .fakten dd,.hero .klein{color:rgba(255,255,255,.78)}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero .karte-bu{color:rgba(255,255,255,.8)}
+.rahmen{border-color:rgba(255,255,255,.35);box-shadow:0 30px 70px rgba(6,24,70,.45)}
+.live{color:#fff}.live:before{color:#ffd23f}
+
+.streifen{background:#ffd23f;border:0}
+.streifen-inner{color:#111;font-weight:600}
+
+.karte{box-shadow:0 6px 24px rgba(15,27,51,.06)}
+.karte:hover{border-color:#b9c8e6;box-shadow:0 14px 34px rgba(15,27,51,.1)}
+.karte.aktiv{background:linear-gradient(180deg,rgba(27,95,217,.07),#fff)}
+.karte.aktiv .haken{color:#fff}
+.betrag{color:#111;background:#ffd23f;padding:2px 12px;border-radius:10px}
+.betrag small{color:#4a3d00}
+.karte.beliebt{border:2px solid #ffd23f}
+.liste span:before,.vorteile li:before{color:var(--akz)}
+
+.nr{color:#fff}
+.auswahl-leiste{background:rgba(255,255,255,.96)}
+input,select,textarea{background:#f7f9fd}
+.vorschau{background:#f7f9fd}
+.vcard{box-shadow:0 10px 28px rgba(15,27,51,.12)}
+.hoch{box-shadow:0 8px 20px rgba(15,27,51,.12)}
+.wa-fab,.btn-wa{color:#05300f}
+.vcard figcaption{color:#fff}
+#nav:not(.fest) .logo-mark{filter:brightness(0) invert(1)}
+.btn.btn-wa{background:var(--wa);color:#05300f}.btn.btn-wa:hover{box-shadow:0 12px 30px rgba(37,211,102,.35)}
