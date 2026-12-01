@@ -3,9 +3,9 @@
   font-weight:300 800;font-style:normal;font-display:swap;
 }
 :root{
-  --bg:#ffffff; --bg2:#eef4ff; --karte:#ffffff; --linie:#dbe4f3;
-  --txt:#0f1b33; --mut:#53607a; --akz:#1b5fd9; --akz2:#3f86ff; --gelb:#ffd23f; --blau:#1b5fd9; --wa:#25d366; --warn:#e5484d;
-  --linie-ui:#8a97b0;   /* Rahmen für Bedienelemente, WCAG-konform */
+  --bg:#ffffff; --bg2:#fff4ef; --karte:#ffffff; --linie:#f0e2da;
+  --txt:#1d1613; --mut:#6b5d56; --akz:#ff4f1f; --akz2:#ff7a3d; --gelb:#ff4f1f; --blau:#ff4f1f; --wa:#25d366; --warn:#e5484d;
+  --linie-ui:#b5a39a;   /* Rahmen für Bedienelemente, WCAG-konform */
   --rad:16px; --schatten:0 18px 50px rgba(15,27,51,.14);
 }
 *{box-sizing:border-box}
@@ -23,7 +23,7 @@ button{font:inherit;color:inherit;-webkit-appearance:none;appearance:none;backgr
 
 /* SCROLL-FORTSCHRITT */
 .fortschritt{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;
-  background:linear-gradient(90deg,var(--akz),#ffe58a)}
+  background:linear-gradient(90deg,var(--akz),#ffb38a)}
 
 /* NAV */
 #nav{position:fixed;top:0;left:0;right:0;z-index:60;padding:16px 0;transition:.3s}
@@ -46,19 +46,19 @@ button{font:inherit;color:inherit;-webkit-appearance:none;appearance:none;backgr
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;border:0;
   padding:13px 26px;border-radius:999px;font-weight:600;line-height:1.2;text-align:center;
   background:linear-gradient(135deg,var(--akz),var(--akz2));color:#111;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,210,63,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,79,31,.28)}
 .btn:active{transform:translateY(0)}
 .btn-sm{padding:12px 20px;font-size:14px}
 .btn-gross{padding:16px 30px}
 .btn-ghost{background:transparent;color:var(--txt);border:1px solid var(--linie-ui)}
-.btn-ghost:hover{border-color:var(--akz);box-shadow:none;background:rgba(255,210,63,.06)}
+.btn-ghost:hover{border-color:var(--akz);box-shadow:none;background:rgba(255,79,31,.06)}
 .btn-wa{background:var(--wa);color:#04220f}
 .btn-wa:hover{box-shadow:0 12px 30px rgba(37,211,102,.3)}
 .breit{width:100%;margin-top:12px}
 
 /* HERO */
 .hero{position:relative;padding:150px 0 80px;overflow:hidden;
-  background:radial-gradient(70% 60% at 80% 10%,rgba(255,210,63,.13),transparent 65%),var(--bg)}
+  background:radial-gradient(70% 60% at 80% 10%,rgba(255,79,31,.13),transparent 65%),var(--bg)}
 .raster{position:absolute;inset:0;pointer-events:none;opacity:.5;
   background-image:linear-gradient(var(--linie) 1px,transparent 1px),linear-gradient(90deg,var(--linie) 1px,transparent 1px);
   background-size:64px 64px;
@@ -111,7 +111,7 @@ h2{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:800;letter-spacing:-.6px;mar
 .karte{position:relative;text-align:left;cursor:pointer;background:var(--karte);border:1px solid var(--linie);
   border-radius:var(--rad);padding:26px;transition:.28s}
 .karte:hover{transform:translateY(-5px);border-color:#45453f}
-.karte.aktiv{border-color:var(--akz);background:linear-gradient(180deg,rgba(255,210,63,.09),var(--karte))}
+.karte.aktiv{border-color:var(--akz);background:linear-gradient(180deg,rgba(255,79,31,.09),var(--karte))}
 .karte-ico{font-size:26px;display:block;margin-bottom:12px}
 .kt{display:block;font-weight:700;font-size:1.12rem;margin-bottom:8px}
 .kp{display:block;color:var(--mut);font-size:15px}
@@ -268,7 +268,7 @@ footer p{margin:12px 0 0}
 /* 404-SEITE */
 .fehlerseite{padding:170px 0 110px;text-align:center;max-width:640px}
 .fehlernummer{font-size:clamp(5rem,16vw,9rem);font-weight:800;line-height:.9;margin:0;letter-spacing:-4px;
-  background:linear-gradient(140deg,var(--akz),rgba(255,210,63,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+  background:linear-gradient(140deg,var(--akz),rgba(255,79,31,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
 .fehlerseite h1{font-size:clamp(1.6rem,4vw,2.3rem);margin:14px 0 0;letter-spacing:-.5px}
 .fehlerseite .sub{margin-inline:auto}
 .mitte-btns{justify-content:center}
@@ -333,7 +333,7 @@ footer p{margin:12px 0 0}
 .liste span:before{content:"✓";position:absolute;left:0;color:var(--akz);font-weight:800}
 .liste .plus{color:var(--mut)}
 .liste .plus:before{content:"+"}
-.karte.beliebt{border-color:rgba(255,210,63,.45)}
+.karte.beliebt{border-color:rgba(255,79,31,.45)}
 .schild{position:absolute;top:-12px;left:24px;background:var(--akz);color:#111;font-size:12px;font-weight:800;
   letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 
@@ -351,64 +351,51 @@ footer p{margin:12px 0 0}
 /* IMO-Farben: Gelb für Preise und Hervorhebungen */
 .betrag{color:var(--gelb)}
 .schild{background:var(--gelb);color:#08101f}
-.karte.beliebt{border-color:rgba(255,210,63,.55)}
+.karte.beliebt{border-color:rgba(255,79,31,.55)}
 
 /* Blau nur noch als kleiner Akzent */
 .liste span:before,.vorteile li:before{color:var(--blau)}
 .liste .plus:before{color:var(--mut)}
 .schild{color:#111}
 
-/* ===== Helles, lebendiges Farbschema (IMO-Blau + Gelb) ===== */
-.btn{background:linear-gradient(135deg,#ffd23f,#ffbf1a);color:#111}
-.btn:hover{box-shadow:0 12px 30px rgba(255,191,26,.4)}
+/* ===== Helles Farbschema: Weiß + Orange-Rot ===== */
+.btn{background:linear-gradient(135deg,#ff4f1f,#ff7a3d);color:#fff}
+.btn:hover{box-shadow:0 12px 30px rgba(255,79,31,.35)}
 .btn-ghost{background:transparent;color:var(--txt);border:1px solid var(--linie-ui)}
-.btn-ghost:hover{background:rgba(27,95,217,.06);border-color:var(--akz)}
-.links a.btn{color:#111}
-.fortschritt{background:linear-gradient(90deg,#ffd23f,#ffbf1a)}
+.btn-ghost:hover{background:rgba(255,79,31,.06);border-color:var(--akz)}
+.links a.btn{color:#fff}
+.btn.btn-wa{background:var(--wa);color:#05300f}.btn.btn-wa:hover{box-shadow:0 12px 30px rgba(37,211,102,.35)}
+.fortschritt{background:linear-gradient(90deg,#ff4f1f,#ff7a3d)}
+#nav.fest{background:rgba(255,255,255,.94);box-shadow:0 4px 20px rgba(29,22,19,.06)}
 
-#nav.fest{background:rgba(255,255,255,.94);box-shadow:0 4px 20px rgba(15,27,51,.06)}
-#nav:not(.fest) .logo{color:#fff}
-#nav:not(.fest) .burger span{background:#fff}
-@media(min-width:761px){
-  #nav:not(.fest) .links a:not(.btn){color:rgba(255,255,255,.88)}
-  #nav:not(.fest) .links a:not(.btn):hover{color:#fff}
-}
+.hero{background:
+  radial-gradient(55% 60% at 90% 10%,rgba(255,122,61,.22),transparent 65%),
+  radial-gradient(45% 55% at 0% 100%,rgba(255,79,31,.10),transparent 65%),
+  linear-gradient(180deg,#fff8f4,#ffffff)}
+.hero h1 em{background:linear-gradient(120deg,#ff4f1f,#ff8a3d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .badge{background:#fff;box-shadow:0 4px 14px rgba(29,22,19,.06)}
+.rahmen{border-color:#fff;border-width:4px;box-shadow:0 30px 70px rgba(255,79,31,.22)}
+.live{color:#fff}.live:before{color:#ff7a3d}
 
-.hero{color:#fff;background:
-  radial-gradient(60% 70% at 85% 15%,rgba(255,210,63,.35),transparent 60%),
-  radial-gradient(50% 60% at 0% 100%,rgba(34,176,255,.45),transparent 65%),
-  linear-gradient(135deg,#1450c4,#1b5fd9 45%,#2f8bff)}
-.hero .raster{--linie:rgba(255,255,255,.12)}
-.hero h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#ffd23f}
-.hero .lead{color:rgba(255,255,255,.88)}
-.hero .badge{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff}
-.hero .fakten{border-top-color:rgba(255,255,255,.28)}
-.hero .fakten dd,.hero .klein{color:rgba(255,255,255,.78)}
-.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
-.hero .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
-.hero .karte-bu{color:rgba(255,255,255,.8)}
-.rahmen{border-color:rgba(255,255,255,.35);box-shadow:0 30px 70px rgba(6,24,70,.45)}
-.live{color:#fff}.live:before{color:#ffd23f}
+.streifen{background:linear-gradient(90deg,#ff4f1f,#ff7a3d);border:0}
+.streifen-inner{color:#fff;font-weight:600}
 
-.streifen{background:#ffd23f;border:0}
-.streifen-inner{color:#111;font-weight:600}
-
-.karte{box-shadow:0 6px 24px rgba(15,27,51,.06)}
-.karte:hover{border-color:#b9c8e6;box-shadow:0 14px 34px rgba(15,27,51,.1)}
-.karte.aktiv{background:linear-gradient(180deg,rgba(27,95,217,.07),#fff)}
+.karte{box-shadow:0 6px 24px rgba(29,22,19,.06)}
+.karte:hover{border-color:#f3c3ad;box-shadow:0 14px 34px rgba(255,79,31,.12)}
+.karte.aktiv{background:linear-gradient(180deg,rgba(255,79,31,.07),#fff)}
 .karte.aktiv .haken{color:#fff}
-.betrag{color:#111;background:#ffd23f;padding:2px 12px;border-radius:10px}
-.betrag small{color:#4a3d00}
-.karte.beliebt{border:2px solid #ffd23f}
+.betrag{color:#fff;background:linear-gradient(135deg,#ff4f1f,#ff7a3d);padding:2px 12px;border-radius:10px}
+.betrag small{color:rgba(255,255,255,.85)}
+.karte.beliebt{border:2px solid #ff4f1f}
+.schild{background:#ff4f1f;color:#fff}
 .liste span:before,.vorteile li:before{color:var(--akz)}
+.liste .plus:before{color:var(--mut)}
 
 .nr{color:#fff}
 .auswahl-leiste{background:rgba(255,255,255,.96)}
-input,select,textarea{background:#f7f9fd}
-.vorschau{background:#f7f9fd}
-.vcard{box-shadow:0 10px 28px rgba(15,27,51,.12)}
-.hoch{box-shadow:0 8px 20px rgba(15,27,51,.12)}
-.wa-fab,.btn-wa{color:#05300f}
+input,select,textarea{background:#fffaf7}
+.vorschau{background:#fffaf7}
+.vcard{box-shadow:0 10px 28px rgba(29,22,19,.12)}
 .vcard figcaption{color:#fff}
-#nav:not(.fest) .logo-mark{filter:brightness(0) invert(1)}
-.btn.btn-wa{background:var(--wa);color:#05300f}.btn.btn-wa:hover{box-shadow:0 12px 30px rgba(37,211,102,.35)}
+.hoch{box-shadow:0 8px 20px rgba(29,22,19,.12)}
+.wa-fab{color:#05300f}
