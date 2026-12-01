@@ -4,9 +4,9 @@ Entwurf vom 1.12.2026, auf Basis der Euregio-Carwash-Seite (gleicher Inhaber, Eu
 Videos und Bilder stammen von Euregio Carwash.
 
 ## Fehlt noch (vom Kunden)
-- [ ] E-Mail-Adresse (Impressum + Datenschutz, aktuell Platzhalter)
-- [ ] Registergericht + HRB-Nummer der GmbH (Impressum)
-- [ ] USt-IdNr. der GmbH (Impressum; die alte DE360131266 gehört zum Einzelunternehmen Euregio)
+- [x] E-Mail: euregiocarwash@hotmail.com (von Euregio übernommen, auf Nils' Wunsch)
+- [ ] Registergericht + HRB-Nummer der GmbH – bei einer GmbH Pflicht im Impressum, Euregio hatte keine (Einzelunternehmen)
+- [ ] USt-IdNr.: DE360131266 von Euregio übernommen – prüfen, ob sie auch für die GmbH gilt (meist hat eine GmbH eine eigene)
 - [ ] Bestätigen: Adresse Grüner Weg 54, 52070 Aachen (aus Trustpilot/Verzeichnissen)?
 - [ ] Bestätigen: Telefon 0177 3617931 und WhatsApp 0157 53209427 gelten weiter?
 - [ ] Logo von IMO Car Wash als Datei (aktuell neutraler Tropfen + Schriftzug)
