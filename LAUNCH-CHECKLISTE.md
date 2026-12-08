@@ -11,7 +11,7 @@ Videos und Bilder stammen von Euregio Carwash.
 - [ ] Bestätigen: Telefon 0177 3617931 und WhatsApp 0157 53209427 gelten weiter?
 - [ ] Logo von IMO Car Wash als Datei (aktuell neutraler Tropfen + Schriftzug)
 - [ ] Werden weiterhin LKW / Busse / Wohnmobile gewaschen? (bei Euregio ja, hier bewusst weggelassen)
-- [ ] Domain
+- [x] Domain: imoautopflege.de (STRATO), Hosting GitHub Pages
 
 ## Recht
 - [x] Impressum (GmbH, Geschäftsführer) – Platzhalter s. o.
@@ -25,4 +25,4 @@ Videos und Bilder stammen von Euregio Carwash.
 - [x] WhatsApp-Anfrage mit Abholadresse getestet
 - [x] Handy ohne waagerechtes Scrollen geprüft
 - [x] Neues Vorschaubild (logo/social-vorschau.jpg)
-- [ ] Nach Domain-Wahl: canonical, og:url, sitemap.xml, robots.txt ergänzen
+- [x] canonical, og:url, sitemap.xml, robots.txt, noindex entfernt (8.12.)

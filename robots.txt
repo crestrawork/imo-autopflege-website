@@ -1,5 +1,4 @@
-# robots.txt – Imo Autopflege
-# Impressum und Datenschutz tragen ein noindex im Seitenkopf.
-
 User-agent: *
 Allow: /
+
+Sitemap: https://imoautopflege.de/sitemap.xml
