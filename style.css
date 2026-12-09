@@ -64,7 +64,7 @@ button{font:inherit;color:inherit;-webkit-appearance:none;appearance:none;backgr
   background-size:64px 64px;
   mask-image:radial-gradient(70% 60% at 50% 0%,#000,transparent 75%);
   -webkit-mask-image:radial-gradient(70% 60% at 50% 0%,#000,transparent 75%)}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
 .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--linie);background:rgba(255,255,255,.03);
   padding:7px 16px;border-radius:999px;font-size:14px;color:var(--mut)}
 .ampel{color:var(--mut);font-size:11px;line-height:1}
