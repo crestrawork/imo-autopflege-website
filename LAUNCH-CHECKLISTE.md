@@ -16,7 +16,7 @@ Videos und Bilder stammen von Euregio Carwash.
 ## Recht
 - [x] Impressum (Einzelunternehmen, Inhaber)
 - [x] Datenschutz angepasst
-- [x] Kein Cookie-Banner nötig: Schrift lokal, Karte erst auf Klick, kein Tracking
+- [x] Besucherzählung über Crestra (sales.crestra.de/a.js) mit Cookie-Einstellungen, Datenschutz Abschnitt 3 (9.12.)
 - [x] Google-Bewertungen von Euregio entfernt (gehören nicht zur neuen Firma)
 
 ## Technik / SEO
